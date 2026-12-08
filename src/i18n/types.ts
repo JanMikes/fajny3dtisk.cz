@@ -108,10 +108,6 @@ export interface Translations {
       title: string;
       description: string;
     };
-    pc: {
-      title: string;
-      description: string;
-    };
     colorsNote: string;
   };
 
@@ -414,10 +410,6 @@ export interface Translations {
         description: string;
       };
       abs: {
-        name: string;
-        description: string;
-      };
-      pc: {
         name: string;
         description: string;
       };

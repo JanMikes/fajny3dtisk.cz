@@ -51,7 +51,6 @@ export const pl: Translations = {
         asa: 'ASA — na zewnątrz, na słońce',
         tpu: 'TPU — elastyczne części',
         abs: 'ABS — odporny na ciepło',
-        pc: 'PC — wyjątkowo mocny',
       },
       infillLabel: 'Wypełnienie',
       infillHint: 'Wnętrze nie jest drukowane w pełni. 15 % wystarcza do większości rzeczy, więcej ustaw dla części obciążonych.',
@@ -203,8 +202,8 @@ export const pl: Translations = {
 
   materials: {
     heading: 'Materiały do druku 3D:',
-    subheading: 'PLA, PETG, TPU, ASA, ABS i PC',
-    intro: 'Obecnie panuję nad sześcioma materiałami: PLA, PETG, TPU, ASA, ABS i PC. Powierzchnia druku ma miłe 256 × 256 × 256 mm, więc zwykłe pudełka, uchwyty czy urocze statki kosmiczne nie stanowią problemu.',
+    subheading: 'PLA, PETG, TPU, ASA i ABS',
+    intro: 'Obecnie panuję nad pięcioma materiałami: PLA, PETG, TPU, ASA i ABS. Powierzchnia druku ma miłe 256 × 256 × 256 mm, więc zwykłe pudełka, uchwyty czy urocze statki kosmiczne nie stanowią problemu.',
     pla: {
       title: 'PLA',
       description: 'Idealny do figurek, biżuterii, prototypów i drobnych gadżetów marketingowych. Świetnie wygląda, a drukowanie z niego to przyjemność.',
@@ -224,10 +223,6 @@ export const pl: Translations = {
     abs: {
       title: 'ABS',
       description: 'Filament ABS jest wytrzymałym i odpornym plastikiem, który się używa do części funkcjonalnych, części zamiennych lub modeli narażonych na wyższe temperatury. Jest mocniejszy niż zwykły PLA.',
-    },
-    pc: {
-      title: 'PC',
-      description: 'Filament PC jest niezwykle wytrzymałym i termoodpornym materiałem odpowiednim do części technicznych i mechanicznie obciążonych. Nadaje się tam, gdzie potrzebna jest wysoka odporność na wstrząsy i ciepło.',
     },
     colorsNote: 'Kolory? Podstawowe mam w magazynie, specjalne odcienie chętnie zamówię. Wielokolorowy druk? Tak! Nowa drukarka radzi sobie z tym perfekcyjnie.',
   },
@@ -283,7 +278,7 @@ export const pl: Translations = {
       },
       materials: {
         question: 'Jakich materiałów używamy do druku 3D?',
-        answer: 'Drukujemy z sześciu materiałów: PLA (idealny do rzeczy dekoracyjnych, zabawek, prototypów), PETG (bardziej wytrzymały, znosi wyższe temperatury), TPU (elastyczny i wytrzymały), ASA (do użytku zewnętrznego, odporny na UV), ABS (wytrzymały, termoodporny) i PC czyli poliwęglan (niezwykle wytrzymały i żaroodporny). W naszym magazynie w Frydku-Mistku mamy podstawowe kolory pod ręką, specjalne odcienie chętnie zamówię!',
+        answer: 'Drukujemy z pięciu materiałów: PLA (idealny do rzeczy dekoracyjnych, zabawek, prototypów), PETG (bardziej wytrzymały, znosi wyższe temperatury), TPU (elastyczny i wytrzymały), ASA (do użytku zewnętrznego, odporny na UV) i ABS (wytrzymały, termoodporny). W naszym magazynie w Frydku-Mistku mamy podstawowe kolory pod ręką, specjalne odcienie chętnie zamówię!',
       },
       delivery: {
         question: 'Dokąd dostarczamy druki 3D?',
@@ -341,7 +336,7 @@ export const pl: Translations = {
 
   footer: {
     aboutHeading: 'Druk 3D Frydek-Mistek',
-    aboutText: 'Fajny Druk 3D to rodzinna usługa specjalizująca się w szybkim i jakościowym druku 3D w Frydku-Mistku i okolicach. Drukujemy z sześciu różnych materiałów (PLA, PETG, TPU, ASA, ABS, PC) z ekspresową dostawą do 48 godzin.',
+    aboutText: 'Fajny Druk 3D to rodzinna usługa specjalizująca się w szybkim i jakościowym druku 3D w Frydku-Mistku i okolicach. Drukujemy z pięciu różnych materiałów (PLA, PETG, TPU, ASA, ABS) z ekspresową dostawą do 48 godzin.',
     servicesHeading: 'Nasze usługi druku 3D',
     services: {
       printing: 'Druk 3D na zamówienie',
@@ -354,7 +349,7 @@ export const pl: Translations = {
     whyUsHeading: 'Dlaczego druk 3D u nas?',
     whyUsText: 'W Frydku-Mistku oferujemy najszybszy druk 3D w regionie. Nasza nowoczesna drukarka 3D potrafi przetworzyć każdy projekt – od prostych prototypów po skomplikowane części mechaniczne.',
     tagline: 'Plastikowe (Druk 3D) marzenia na już',
-    copyright: 'Michał Trněný © {year} | Fajny Druk 3D | Frydek-Mistek | Druk 3D na zamówienie | Materiały PLA PETG TPU ASA ABS PC',
+    copyright: 'Michał Trněný © {year} | Fajny Druk 3D | Frydek-Mistek | Druk 3D na zamówienie | Materiały PLA PETG TPU ASA ABS',
   },
 
   seo: {
@@ -369,7 +364,7 @@ export const pl: Translations = {
   structuredData: {
     businessName: 'Fajny Druk 3D',
     alternateName: 'Fajny Druk 3D Frydek-Mistek',
-    description: 'Profesjonalny druk 3D na zamówienie w Frydku-Mistku i okolicach. Szybki druk 3D z sześciu materiałów (PLA, PETG, TPU, ASA, ABS, PC) do 48h z osobistym podejściem i jakościowymi wynikami.',
+    description: 'Profesjonalny druk 3D na zamówienie w Frydku-Mistku i okolicach. Szybki druk 3D z pięciu materiałów (PLA, PETG, TPU, ASA, ABS) do 48h z osobistym podejściem i jakościowymi wynikami.',
     countryName: 'Republika Czeska',
     offerCatalogName: 'Usługi druku 3D',
     services: {
@@ -392,10 +387,6 @@ export const pl: Translations = {
       abs: {
         name: 'Druk 3D z ABS',
         description: 'Druk 3D z materiału ABS - wytrzymały i termoodporny materiał do części funkcjonalnych',
-      },
-      pc: {
-        name: 'Druk 3D z PC (poliwęglan)',
-        description: 'Druk 3D z poliwęglanu - niezwykle wytrzymały i żaroodporny materiał do wymagających aplikacji',
       },
       modeling: {
         name: 'Modelowanie 3D',

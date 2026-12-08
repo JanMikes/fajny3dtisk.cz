@@ -51,7 +51,6 @@ export const cs: Translations = {
         asa: 'ASA — na ven, odolá slunci',
         tpu: 'TPU — pružné díly, těsnění',
         abs: 'ABS — snese vyšší teploty',
-        pc: 'PC — extrémně pevný',
       },
       infillLabel: 'Výplň',
       infillHint: 'Vnitřek se netiskne plný. 15 % stačí na většinu věcí, víc dejte na namáhané díly.',
@@ -203,8 +202,8 @@ export const cs: Translations = {
 
   materials: {
     heading: '3D tisk materiály:',
-    subheading: 'PLA, PETG, TPU, ASA, ABS a PC',
-    intro: 'Aktuálně tisknu z šesti druhů materiálů: PLA, PETG, TPU, ASA, ABS a PC. Tisková plocha má sympatických 256 × 256 × 256 mm, takže běžné krabičky, držáky či roztomilé kosmické lodě nejsou problém.',
+    subheading: 'PLA, PETG, TPU, ASA a ABS',
+    intro: 'Aktuálně tisknu z pěti druhů materiálů: PLA, PETG, TPU, ASA a ABS. Tisková plocha má sympatických 256 × 256 × 256 mm, takže běžné krabičky, držáky či roztomilé kosmické lodě nejsou problém.',
     pla: {
       title: 'PLA',
       description: 'Ideální na figurky, šperky, prototypy a drobné marketingové předměty. Skvěle vypadá a tisknout s ním je radost.',
@@ -224,10 +223,6 @@ export const cs: Translations = {
     abs: {
       title: 'ABS',
       description: 'ABS filament je houževnatý a odolný plast, který se používá pro funkční díly, náhradní součástky nebo modely vystavené vyšším teplotám. Je pevnější než běžný PLA.',
-    },
-    pc: {
-      title: 'PC',
-      description: 'PC filament je extrémně pevný a teplotně odolný materiál vhodný pro technické a mechanicky namáhané díly. Hodí se tam, kde je potřeba vysoká odolnost vůči nárazům a teplu.',
     },
     colorsNote: 'Barvy? Základní mám skladem, speciální odstíny rád doobjednám. Mnohobarevný tisk? Ano! Nová tiskárna to zvládá na jedničku.',
   },
@@ -283,7 +278,7 @@ export const cs: Translations = {
       },
       materials: {
         question: 'Jaké materiály používáme pro 3D tisk?',
-        answer: 'Tiskneme ze šesti materiálů: PLA (perfektní pro dekorativní věci, hračky, prototypy), PETG (odolnější, snese vyšší teploty), TPU (pružný a odolný), ASA (venkovní použití, UV odolný), ABS (houževnatý, tepelně odolný) a PC neboli polykarbonát (extrémně pevný a žáruvzdorný). V našem skladu ve Frýdku-Místku máme základní barvy po ruce, speciální odstíny rád objednám!',
+        answer: 'Tiskneme z pěti materiálů: PLA (perfektní pro dekorativní věci, hračky, prototypy), PETG (odolnější, snese vyšší teploty), TPU (pružný a odolný), ASA (venkovní použití, UV odolný) a ABS (houževnatý, tepelně odolný). V našem skladu ve Frýdku-Místku máme základní barvy po ruce, speciální odstíny rád objednám!',
       },
       delivery: {
         question: 'Kam 3D tisk dodáváme?',
@@ -341,7 +336,7 @@ export const cs: Translations = {
 
   footer: {
     aboutHeading: '3D tisk Frýdek-Místek',
-    aboutText: 'Fajný 3D tisk je rodinná služba specializující se na rychlý a kvalitní 3D tisk ve Frýdku-Místku a okolí. Tiskneme ze šesti různých materiálů (PLA, PETG, TPU, ASA, ABS, PC) s expresním dodáním do 48 hodin.',
+    aboutText: 'Fajný 3D tisk je rodinná služba specializující se na rychlý a kvalitní 3D tisk ve Frýdku-Místku a okolí. Tiskneme z pěti různých materiálů (PLA, PETG, TPU, ASA, ABS) s expresním dodáním do 48 hodin.',
     servicesHeading: 'Naše služby 3D tisku',
     services: {
       printing: '3D tisk na zakázku',
@@ -354,7 +349,7 @@ export const cs: Translations = {
     whyUsHeading: 'Proč 3D tisk u nás?',
     whyUsText: 'Ve Frýdku-Místku nabízíme nejrychlejší 3D tisk v regionu. Naše moderní 3D tiskárna dokáže zpracovat jakýkoliv projekt – od jednoduchých prototypů po složité mechanické díly.',
     tagline: 'Plastové (3D Tisk) sny na počkání',
-    copyright: 'Michal Trněný © {year} | Fajný 3D tisk | Frýdek-Místek | 3D tisk na zakázku | PLA PETG TPU ASA ABS PC materiály',
+    copyright: 'Michal Trněný © {year} | Fajný 3D tisk | Frýdek-Místek | 3D tisk na zakázku | PLA PETG TPU ASA ABS materiály',
   },
 
   seo: {
@@ -369,7 +364,7 @@ export const cs: Translations = {
   structuredData: {
     businessName: 'Fajný 3D tisk',
     alternateName: 'Fajný 3D tisk Frýdek-Místek',
-    description: 'Profesionální 3D tisk na zakázku ve Frýdku-Místku a okolí. Rychlý 3D tisk ze šesti materiálů (PLA, PETG, TPU, ASA, ABS, PC) do 48h s osobním přístupem a kvalitními výsledky.',
+    description: 'Profesionální 3D tisk na zakázku ve Frýdku-Místku a okolí. Rychlý 3D tisk z pěti materiálů (PLA, PETG, TPU, ASA, ABS) do 48h s osobním přístupem a kvalitními výsledky.',
     countryName: 'Česká republika',
     offerCatalogName: '3D tiskové služby',
     services: {
@@ -392,10 +387,6 @@ export const cs: Translations = {
       abs: {
         name: '3D tisk z ABS',
         description: '3D tisk z ABS materiálu - houževnatý a tepelně odolný materiál pro funkční díly',
-      },
-      pc: {
-        name: '3D tisk z PC (polykarbonát)',
-        description: '3D tisk z polykarbonátu - extrémně pevný a žáruvzdorný materiál pro náročné aplikace',
       },
       modeling: {
         name: '3D modelování',

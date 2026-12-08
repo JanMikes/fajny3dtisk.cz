@@ -11,7 +11,7 @@
  * │                                                                           │
  * │  Confirmed by Michal (2026-11): PLA 300, PETG 300, ASA 350 CZK/kg ·        │
  * │  markup 40–45 % · 52.50 CZK/h · 50 CZK per order · minimum 250 CZK.      │
- * │  TPU / ABS / PC costs below are PLACEHOLDERS.                             │
+ * │  TPU / ABS costs below are PLACEHOLDERS.                                  │
  * └─────────────────────────────────────────────────────────────────────────┘
  *
  * WHAT THE PRICE COVERS: material + printing. "Printing" is printer time at
@@ -38,14 +38,13 @@ export interface Material {
   costPerKg: number;
 }
 
-/** The six materials offered, in display order. */
+/** The five materials offered, in display order. */
 export const MATERIALS: Material[] = [
   { id: 'pla',  name: 'PLA',  density: 1.24, costPerKg: 300 },   // confirmed
   { id: 'petg', name: 'PETG', density: 1.27, costPerKg: 300 },   // confirmed
   { id: 'asa',  name: 'ASA',  density: 1.07, costPerKg: 350 },   // confirmed
   { id: 'tpu',  name: 'TPU',  density: 1.21, costPerKg: 750 },   // PLACEHOLDER — confirm
   { id: 'abs',  name: 'ABS',  density: 1.04, costPerKg: 450 },   // PLACEHOLDER — confirm
-  { id: 'pc',   name: 'PC',   density: 1.20, costPerKg: 900 },   // PLACEHOLDER — confirm
 ];
 
 export const DEFAULT_MATERIAL_ID = 'pla';
